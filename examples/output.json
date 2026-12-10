@@ -1,0 +1,11 @@
+{
+  "remaining": 0,
+  "allocated": 3,
+  "requisitions": [
+    {
+      "id": "r",
+      "allocated": 3,
+      "unfilled": 2
+    }
+  ]
+}

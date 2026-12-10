@@ -1,0 +1,9 @@
+{
+  "capacity": 3,
+  "requisitions": [
+    {
+      "id": "r",
+      "effort": 5
+    }
+  ]
+}
